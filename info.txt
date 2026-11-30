@@ -1,1 +1,3 @@
-Linija teksta.txt
+Linija teksta
+2. linija
+3. linija
